@@ -5,3 +5,7 @@ Since I have no intention of deploying this as a verified desktop app, setup ins
 3. Next [create an OAuth client ID credential](https://developers.google.com/workspace/guides/create-credentials#create_a_oauth_client_id_credential). You will be [creating Desktop application credentials](https://developers.google.com/workspace/guides/create-credentials#desktop).
 4. Download the created credentials JSON file and save it as credentials.json inside the top level of your local copy of this repository.
 5. When you run the program, it will prompt you to authorize it to access your Google account.
+
+# Example of a valid screenshot
+The screenshot should include the scheduled shifts (not the punched shifts) and their dates, like this:
+![](https://github.com/hkcountryman/teamworks-grabber/blob/assets/tmp.png)
